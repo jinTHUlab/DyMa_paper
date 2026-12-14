@@ -1,0 +1,176 @@
+Spiral I:
+  D: 50
+  nt: 64
+  nsubj1: 110
+  nsubj2: 110
+  noise_std: 1.0
+  dm_params:
+    r_scale0: 0.5
+    turns0: 3.0
+    turns_amp: 0.8
+    anisotropy_amp: 0.6
+    embedding_seed: 0
+    u_scale_amp: 1.2
+    u_scale_kappa: 8.0
+  sim1:
+    delta0: 0.0
+    scale_amp: -0.8
+  sim2:
+    delta0: 0.7853981633974483
+    scale_amp: 0.8
+  perturbation:
+    dm_params:
+      r_scale0: 0.05
+      turns0: 0.4
+      turns_amp: 0.1
+      anisotropy_amp: 0.1
+      u_scale_amp: 0.2
+      u_scale_kappa: 1.0
+    sim1:
+      delta0: 0.1
+      scale_amp: 0.1
+    sim2:
+      delta0: 0.1
+      scale_amp: 0.1
+Spiral II:
+  D: 50
+  nt: 64
+  n_pool: 400
+  nsubj1: 110
+  nsubj2: 110
+  noise_std: 1.0
+  dm_params:
+    r_scale0: 0.5
+    turns0: 3.0
+    delta0: 0.0
+    scale_amp: 0.0
+    turns_amp: 0.8
+    anisotropy_amp: 0.6
+    embedding_seed: 0
+    u_scale_amp: 1.2
+    u_scale_kappa: 8.0
+  perturbation:
+    dm_params:
+      r_scale0: 0.05
+      turns0: 0.4
+      turns_amp: 0.1
+      anisotropy_amp: 0.1
+      u_scale_amp: 0.2
+      u_scale_kappa: 1.0
+Swiss roll:
+  D: 50
+  nt: 64
+  nsubj1: 110
+  nsubj2: 110
+  noise_std: 1.0
+  dm_params:
+    drift_u1: 0.2
+    drift_u2: 0.0
+    translate_speed: 5.0
+    rotation_freq: 1.0
+  sim1:
+    u2_low: 0.0
+    u2_high: 6.0
+    u1_low: 6.0
+    u1_high: 9.5
+  sim2:
+    u2_low: 0.0
+    u2_high: 6.0
+    u1_low: 8.5
+    u1_high: 12.0
+  perturbation:
+    dm_params:
+      drift_u1: 0.2
+      drift_u2: 0.1
+      translate_speed: 0.5
+      rotation_freq: 0.1
+    sim1:
+      u2_low: 0.15
+      u2_high: 0.15
+      u1_low: 0.15
+      u1_high: 0.15
+    sim2:
+      u2_low: 0.15
+      u2_high: 0.15
+      u1_low: 0.15
+      u1_high: 0.15
+MNIST (4):
+  nsubj1: 110
+  nsubj2: 110
+  nt: 25
+  noise_std: 0.05
+  dm_params:
+    digit: 4
+    n_templates: 8
+    panel_dim: 25
+    beta: 1.5
+    morph_concentration: 8.0
+    morph_amplitude: 0.35
+    padding: 6
+    interpolation_order: 3
+    stable_rotation_amp: 0.25
+    stable_horizontal_amp: 3.0
+    stable_vertical_amp: 1.6
+    stable_scale: 0.34
+    nuisance_rotation_amp: 1.1
+    nuisance_horizontal_amp: 5.0
+    nuisance_vertical_amp: 5.0
+    pulse_low: 0.03
+    pulse_high: 3.8
+    pulse_concentration: 18.0
+    pulse_phase: 0.5
+    projection_seed: 20260729
+    permutation_seed: 20260730
+    center_quad_n: 16
+  perturbation:
+    dm_params:
+      beta: 0.4
+      stable_scale: 0.04
+      stable_horizontal_amp: 0.3
+      stable_vertical_amp: 0.2
+      nuisance_rotation_amp: 0.1
+      nuisance_horizontal_amp: 0.4
+      nuisance_vertical_amp: 0.4
+      pulse_low: 0.01
+      pulse_high: 0.35
+      pulse_concentration: 1.5
+MNIST (8):
+  nsubj1: 110
+  nsubj2: 110
+  nt: 25
+  noise_std: 0.05
+  dm_params:
+    digit: 8
+    n_templates: 8
+    panel_dim: 25
+    beta: 1.5
+    morph_concentration: 8.0
+    morph_amplitude: 0.35
+    padding: 6
+    interpolation_order: 3
+    stable_rotation_amp: 0.25
+    stable_horizontal_amp: 3.0
+    stable_vertical_amp: 1.6
+    stable_scale: 0.34
+    nuisance_rotation_amp: 1.1
+    nuisance_horizontal_amp: 5.0
+    nuisance_vertical_amp: 5.0
+    pulse_low: 0.03
+    pulse_high: 3.8
+    pulse_concentration: 18.0
+    pulse_phase: 0.5
+    projection_seed: 20260729
+    permutation_seed: 20260730
+    center_quad_n: 16
+  perturbation:
+    dm_params:
+      beta: 0.4
+      stable_scale: 0.04
+      stable_horizontal_amp: 0.3
+      stable_vertical_amp: 0.2
+      nuisance_rotation_amp: 0.1
+      nuisance_horizontal_amp: 0.4
+      nuisance_vertical_amp: 0.4
+      pulse_low: 0.01
+      pulse_high: 0.35
+      pulse_concentration: 1.5
